@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "F:/programming"
+		},
+		{
+			"name": "Esp1",
+			"path": "../Esp1"
+		},
+		{
+			"name": "Esp2",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
