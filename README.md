@@ -56,6 +56,11 @@ Esp2/
 - Single-client web server — not designed for multiple simultaneous connections
 - No HTTPS/authentication — intended for local network use only
 
-## What I Learned
+## What We Learned
 
-Working on this project helped me understand non-blocking timing patterns on embedded systems (`millis()` vs `delay()`), and how to implement a minimal HTTP server directly on a microcontroller without relying on external web frameworks.
+Working on this project helped us understand non-blocking timing patterns on embedded systems (millis() vs delay()), and how to implement a minimal HTTP server directly on a microcontroller without relying on external web frameworks.
+
+## Contributors
+
+- [Mohammadreza Osuli](https://github.com/MoRe-O)
+- [Hossein Sabzforoush](https://github.com/HosseinSabzforoush)
